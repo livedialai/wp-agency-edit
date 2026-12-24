@@ -52,9 +52,10 @@ class WP_Agency_Edit_Fernruf {
 		}
 
 		$args = array(
-			'method'  => $methode,
-			'timeout' => self::TIMEOUT,
-			'headers' => self::kopf( $zugang ),
+			'method'      => $methode,
+			'timeout'     => self::TIMEOUT,
+			'redirection' => 0,
+			'headers'     => self::kopf( $zugang ),
 		);
 		if ( 'POST' === $methode ) {
 			$args['headers']['Content-Type'] = 'application/json';

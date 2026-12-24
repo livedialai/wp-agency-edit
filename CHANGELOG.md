@@ -1,5 +1,13 @@
 # Änderungen
 
+## 1.2.1 — 24.12.2026
+
+Sicherheit: Anmeldekopfzeile bleibt bei der Gegenstelle.
+
+- `WP_Agency_Edit_Fernruf::ruf()` setzt `'redirection' => 0`. Bisher folgte
+  `wp_remote_request()` einer 3xx-Antwort und gab dabei den Kopf
+  `Authorization: Basic` (Agentur-Zugang) an das Redirect-Ziel weiter.
+
 ## 1.2.0 — 17.09.2026
 
 Eigenes Agentur-Passwort, im Chatfenster gesetzt und geändert.
